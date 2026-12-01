@@ -1,52 +1,86 @@
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjJmZW9lMnFyanMzcmJrMmhmNWNwd2ljNHR0bW9pbDdvNWczb3RxaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26FLdmIp6wJr91JAI/giphy.gif" alt="Banner GIF" width="100%" />
+# 👋 Hey, I'm Faza Rama Nugraha!
 
-<!-- ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=fazaram.visitor-badge&left_color=red&right_color=green) -->
+\<p align="center">   \<img src="[https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjJmZW9lMnFyanMzcmJrMmhmNWNwd2ljNHR0bW9pbDdvNWczb3RxaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26FLdmIp6wJr91JAI/giphy.gif](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjJmZW9lMnFyanMzcmJrMmhmNWNwd2ljNHR0bW9pbDdvNWczb3RxaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26FLdmIp6wJr91JAI/giphy.gif)" width="100%" /> \</p>
 
----
-
-### 💫 About Me:
-
-<div style="display: flex; align-items: justify;">
-  <div>
-    <h3>I'm a Fullstack Developer</h3>
-    <p>
-      I specialize in crafting both frontend and backend applications with clean, scalable code. Passionate about Laravel, Tailwind CSS, and building impactful web solutions.
-    </p>
-    <img src="https://i.pinimg.com/originals/16/7d/99/167d99e5dc5604b974ef70c159b9681d.gif" width="200" alt="Coding gif" />
-  </div>
-  
-</div>
+\<p align="center">   \<a href="[https://github.com/fazaram](https://github.com/fazaram)">     \<img src="[https://komarev.com/ghpvc/?username=fazaram&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=fazaram\&style=flat-square\&color=blue)" alt="Profile Views" />   \</a> \</p>
 
 ---
 
-### Connect with me:
+## 💫 About Me
 
-<p align="left">
-<a href="https://linkedin.com/in/fazaramanugraha" target="_blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin.com/in/fazaramanugraha" /></a>
-<a href="https://instagram.com/fazaraman" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="fazaraman" /></a>
-</p>
+\<img align="right" width="200" src="[https://i.pinimg.com/originals/16/7d/99/167d99e5dc5604b974ef70c159b9681d.gif](https://i.pinimg.com/originals/16/7d/99/167d99e5dc5604b974ef70c159b9681d.gif)" />
+
+I'm a **Full-Stack Developer & Testing Analyst** passionate about technology, software development, and digital innovation.
+
+I enjoy building web applications, exploring new technologies, and turning ideas into practical solutions.
+
+- 💻 Interested in Full-Stack Development
+- 🧪 Exploring Software Testing & Quality Assurance
+- 🚀 Building and growing [Solvia](https://solvia.id)
+- 🌱 Always learning and improving
+- 🎯 Passionate about Technology, Business, and Growth
+
+\<br clear="right"/>
 
 ---
 
-### 💻 Tech Stack:
+## 🌐 Connect With Me
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,php,react,nodejs,expressjs,python,golang,laravel,tailwindcss,mysql,postgres,notion,figma&theme=dark)](https://skillicons.dev)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=fazaram&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/fazaramanugraha](https://linkedin.com/in/fazaramanugraha)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/fazaraman](https://instagram.com/fazaraman)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />
+&#x20; \</a>
+&#x20; \<a href="[https://solvia.id](https://solvia.id)">
+&#x20;   \<img src="[https://img.shields.io/badge/Solvia-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Solvia-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Solvia" />
+&#x20; \</a>
+\</p>
 
 ---
 
-### 🎮 Play With Me
+## 💻 Tech Stack & Tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fazaram/fazaram/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fazaram/fazaram/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/fazaram/fazaram/output/pacman-contribution-graph.svg">
-</picture>
+**Languages**
 
-###
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,php,python,go](https://skillicons.dev/icons?i=html,css,javascript,php,python,go)" />
+\</p>
 
+**Frameworks & Libraries**
 
+\<p>   \<img src="[https://skillicons.dev/icons?i=laravel,react,nodejs,express,tailwind](https://skillicons.dev/icons?i=laravel,react,nodejs,express,tailwind)" /> \</p>
 
+**Database & Development Tools**
 
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,figma,notion](https://skillicons.dev/icons?i=mysql,postgres,docker,git,github,figma,notion)" />
+\</p>
 
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=fazaram&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=fazaram\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=fazaram&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=fazaram\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🎮 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/fazaram/fazaram/output/pacman-contribution-graph-dark.svg](https://raw.githubusercontent.com/fazaram/fazaram/output/pacman-contribution-graph-dark.svg)" width="100%" alt="Pacman Contribution Graph" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Passionate about Technology, Business, and Growth."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
